@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:15:22.595Z",
+  "updatedAt": "2026-11-29T13:20:36.932Z",
   "source": {
     "provider": "GitHub Actions",
     "accountRegion": "asia",
@@ -34,11 +34,11 @@
       "soloLosses": 87,
       "soloWr": 47.9,
       "flexTier": "EMERALD",
-      "flexRank": "II",
-      "flexLp": 84,
-      "flexWins": 122,
+      "flexRank": "I",
+      "flexLp": 3,
+      "flexWins": 123,
       "flexLosses": 134,
-      "flexWr": 47.66,
+      "flexWr": 47.86,
       "notes": "Flex tracked"
     },
     {
@@ -79,10 +79,10 @@
       "soloWr": 54.66,
       "flexTier": "DIAMOND",
       "flexRank": "IV",
-      "flexLp": 0,
-      "flexWins": 103,
+      "flexLp": 18,
+      "flexWins": 104,
       "flexLosses": 110,
-      "flexWr": 48.36,
+      "flexWr": 48.6,
       "notes": "Flex tracked"
     },
     {
@@ -313,16 +313,16 @@
   ],
   "latestNotes": [
     {
-      "date": "2026-11-29T13:15:22.594Z",
+      "date": "2026-11-29T13:20:36.931Z",
       "player": "Road to the Top#A1E",
       "scope": "Last 20 ranked games",
-      "summary": "Road to the Top#A1E: last 20 games, 8W-12L, avg KDA 2.45, CS/min 5.38, vision/min 1.05.",
+      "summary": "Road to the Top#A1E: last 20 games, 8W-12L, avg KDA 2.63, CS/min 5.39, vision/min 1.06.",
       "strengths": "Some useful moments, but consistency is not there yet.",
       "weaknesses": "Death count is too high.",
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-11-29T13:15:22.594Z",
+      "date": "2026-11-29T13:20:36.931Z",
       "player": "Vua Bịp Gia Lai#7777",
       "scope": "Last 20 ranked games",
       "summary": "Vua Bịp Gia Lai#7777: last 20 games, 10W-10L, avg KDA 2.09, CS/min 7.49, vision/min 0.81.",
@@ -331,16 +331,16 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-11-29T13:15:22.594Z",
+      "date": "2026-11-29T13:20:36.932Z",
       "player": "Tian laoshi#2252",
       "scope": "Last 20 ranked games",
-      "summary": "Tian laoshi#2252: last 20 games, 9W-11L, avg KDA 2.22, CS/min 6.84, vision/min 0.79.",
+      "summary": "Tian laoshi#2252: last 20 games, 9W-11L, avg KDA 2.28, CS/min 6.87, vision/min 0.84.",
       "strengths": "Some useful moments, but consistency is not there yet.",
       "weaknesses": "Death count is too high.",
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-11-29T13:15:22.594Z",
+      "date": "2026-11-29T13:20:36.932Z",
       "player": "Hốc Văn Trưởng#1207",
       "scope": "Last 20 ranked games",
       "summary": "Hốc Văn Trưởng#1207: last 20 games, 8W-12L, avg KDA 2.68, CS/min 7.30, vision/min 1.39.",
@@ -349,7 +349,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-11-29T13:15:22.595Z",
+      "date": "2026-11-29T13:20:36.932Z",
       "player": "HoangLiuMu#2252",
       "scope": "Last 20 ranked games",
       "summary": "HoangLiuMu#2252: last 20 games, 7W-13L, avg KDA 4.27, CS/min 6.37, vision/min 1.17.",
@@ -358,7 +358,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-11-29T13:15:22.595Z",
+      "date": "2026-11-29T13:20:36.932Z",
       "player": "25 Tuổi Lấy Vợ#1207",
       "scope": "Last 20 ranked games",
       "summary": "25 Tuổi Lấy Vợ#1207: last 20 games, 10W-10L, avg KDA 3.32, CS/min 7.16, vision/min 1.19.",
@@ -367,7 +367,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-11-29T13:15:22.595Z",
+      "date": "2026-11-29T13:20:36.932Z",
       "player": "ĐấuTônCườngGiả#skepy",
       "scope": "Last 20 ranked games",
       "summary": "ĐấuTônCườngGiả#skepy: last 20 games, 9W-11L, avg KDA 3.54, CS/min 7.20, vision/min 0.74.",
@@ -376,7 +376,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-11-29T13:15:22.595Z",
+      "date": "2026-11-29T13:20:36.932Z",
       "player": "Đéo chơi Aram#6887",
       "scope": "Last 20 ranked games",
       "summary": "Đéo chơi Aram#6887: last 20 games, 7W-13L, avg KDA 2.97, CS/min 5.46, vision/min 1.02.",
@@ -385,7 +385,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-11-29T13:15:22.595Z",
+      "date": "2026-11-29T13:20:36.932Z",
       "player": "ANTI BORNG#1152",
       "scope": "Last 20 ranked games",
       "summary": "ANTI BORNG#1152: last 20 games, 16W-4L, avg KDA 4.25, CS/min 7.55, vision/min 0.93.",
@@ -395,6 +395,116 @@
     }
   ],
   "matches": [
+    {
+      "matchStatVersion": 2,
+      "matchId": "VN2_1656805229",
+      "gameStart": "2026-11-29T12:49:34.607Z",
+      "gameVersion": "16.23.841.8428",
+      "queueId": 440,
+      "queueLabel": "Ranked Flex",
+      "durationMin": 27.57,
+      "player": "Road to the Top#A1E",
+      "playerPuuid": "1Eg1doQnS4_-9SmgjzXlgX4287ZTxPuGTRJandjanA_MaL2jKmfN5JKJLt3PEQyfnp5JonNCzFq6XA",
+      "riotId": "Road to the Top#A1E",
+      "champion": "Locke",
+      "role": "MIDDLE",
+      "result": "Win",
+      "kills": 22,
+      "deaths": 4,
+      "assists": 4,
+      "kda": 6.5,
+      "cs": 180,
+      "csMin": 6.53,
+      "visionScore": 21,
+      "visionMin": 0.76,
+      "damage": 32898,
+      "damageMin": 1193.4,
+      "teamKills": 46,
+      "teamDamage": 113560,
+      "killParticipation": 56.52,
+      "damageShare": 28.97,
+      "teamDeaths": 27,
+      "deathShare": 14.81,
+      "gold": 15445,
+      "goldMin": 560.28,
+      "wardsPlaced": 5,
+      "wardsPlacedMin": 0.18,
+      "wardsKilled": 2,
+      "wardsKilledMin": 0.07,
+      "objectiveDamage": 12602,
+      "objectiveDamageMin": 457.15,
+      "items": [
+        3100,
+        8010,
+        3157,
+        4645,
+        1058,
+        3173,
+        3364
+      ],
+      "summonerSpells": [
+        14,
+        4
+      ],
+      "skinId": null,
+      "skinName": "",
+      "aiNote": "Clean win. Keep this pattern: controlled deaths, useful fights, no circus required."
+    },
+    {
+      "matchStatVersion": 2,
+      "matchId": "VN2_1656805229",
+      "gameStart": "2026-11-29T12:49:34.607Z",
+      "gameVersion": "16.23.841.8428",
+      "queueId": 440,
+      "queueLabel": "Ranked Flex",
+      "durationMin": 27.57,
+      "player": "Tian laoshi#2252",
+      "playerPuuid": "Qq7Z3u41ld_Ky3HhUi_6qinnzfbZWHGyNDlr-nxBZuXrQ3eRSKQAh1GFt4Ikq6bgoN0LXZR_quDOeA",
+      "riotId": "Tian laoshi#2252",
+      "champion": "LeeSin",
+      "role": "JUNGLE",
+      "result": "Win",
+      "kills": 2,
+      "deaths": 4,
+      "assists": 14,
+      "kda": 4,
+      "cs": 196,
+      "csMin": 7.11,
+      "visionScore": 43,
+      "visionMin": 1.56,
+      "damage": 12177,
+      "damageMin": 441.73,
+      "teamKills": 46,
+      "teamDamage": 113560,
+      "killParticipation": 34.78,
+      "damageShare": 10.72,
+      "teamDeaths": 27,
+      "deathShare": 14.81,
+      "gold": 11192,
+      "goldMin": 406,
+      "wardsPlaced": 14,
+      "wardsPlacedMin": 0.51,
+      "wardsKilled": 3,
+      "wardsKilledMin": 0.11,
+      "objectiveDamage": 36206,
+      "objectiveDamageMin": 1313.4,
+      "items": [
+        1038,
+        2019,
+        3111,
+        1028,
+        6692,
+        6610,
+        3340
+      ],
+      "summonerSpells": [
+        11,
+        4
+      ],
+      "skinId": null,
+      "skinName": "",
+      "aiNote": "Clean win. Keep this pattern: controlled deaths, useful fights, no circus required."
+    },
     {
       "matchStatVersion": 2,
       "matchId": "VN2_1656753500",
@@ -228071,7 +228181,7 @@
       "queue": "Solo/Duo",
       "matchId": "VN2_1515525419",
       "gameStart": "2026-07-25T16:42:10.988Z",
-      "capturedAt": "2026-11-29T13:15:22.958Z",
+      "capturedAt": "2026-11-29T13:20:37.153Z",
       "tier": "DIAMOND",
       "rank": "II",
       "lp": 75,
@@ -228103,7 +228213,7 @@
       "queue": "Solo/Duo",
       "matchId": "VN2_1521059461",
       "gameStart": "2026-07-29T16:12:58.775Z",
-      "capturedAt": "2026-11-29T13:15:22.833Z",
+      "capturedAt": "2026-11-29T13:20:37.085Z",
       "tier": "DIAMOND",
       "rank": "II",
       "lp": 75,
@@ -243103,11 +243213,43 @@
       "losses": 87,
       "score": 1943,
       "baseline": false
+    },
+    {
+      "player": "Road to the Top#A1E",
+      "playerPuuid": "1Eg1doQnS4_-9SmgjzXlgX4287ZTxPuGTRJandjanA_MaL2jKmfN5JKJLt3PEQyfnp5JonNCzFq6XA",
+      "queueId": 440,
+      "queue": "Flex",
+      "matchId": "VN2_1656805229",
+      "gameStart": "2026-11-29T12:49:34.607Z",
+      "capturedAt": "2026-11-29T13:20:37.076Z",
+      "tier": "EMERALD",
+      "rank": "I",
+      "lp": 3,
+      "wins": 123,
+      "losses": 134,
+      "score": 2303,
+      "baseline": false
+    },
+    {
+      "player": "Tian laoshi#2252",
+      "playerPuuid": "Qq7Z3u41ld_Ky3HhUi_6qinnzfbZWHGyNDlr-nxBZuXrQ3eRSKQAh1GFt4Ikq6bgoN0LXZR_quDOeA",
+      "queueId": 440,
+      "queue": "Flex",
+      "matchId": "VN2_1656805229",
+      "gameStart": "2026-11-29T12:49:34.607Z",
+      "capturedAt": "2026-11-29T13:20:37.098Z",
+      "tier": "DIAMOND",
+      "rank": "IV",
+      "lp": 18,
+      "wins": 104,
+      "losses": 110,
+      "score": 2418,
+      "baseline": false
     }
   ],
   "metrics": {
     "trackedPlayers": 9,
-    "importedMatches": 4139,
+    "importedMatches": 4141,
     "bestRecent": "ANTI BORNG#1152 80%",
     "highestSolo": "Hốc Văn Trưởng#1207 Master I 426 LP",
     "highestFlex": "Hốc Văn Trưởng#1207 Diamond I 75 LP",
