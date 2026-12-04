@@ -1032,13 +1032,13 @@
             ${showFlex ? leagueRankPanel("Flex", player, "flex") : ""}
           </div>
 
-          ${document.body.dataset.page === "players" ? compactMatchHistory(insights.matches) + "</div>" : ""}
-          <div class="player-form-column">
+          ${document.body.dataset.page === "players" ? "" : '<div class="player-form-column">'}
           <div class="league-record">
             <strong>${escapeHtml(summary ? percentText(summary.winRate) : percentText(player.soloWr))}</strong>
             <span>${escapeHtml(summary ? `W/L (${summary.wins}/${summary.losses})` : `Solo (${formatNumber(player.soloWins)}/${formatNumber(player.soloLosses)})`)}</span>
           </div>
 
+          ${document.body.dataset.page === "players" ? compactMatchHistory(insights.matches) + '</div><div class="player-form-column">' : ""}
           <div class="league-extra">
             <span>Positions</span>
             <div class="profile-chip-row profile-role-row">
