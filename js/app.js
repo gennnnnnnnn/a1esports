@@ -1026,11 +1026,13 @@
             </div>
           </div>
 
+          ${document.body.dataset.page === "players" ? '<div class="player-rank-column">' : ""}
           <div class="league-ranks ${showSolo && showFlex ? "" : "single"}">
             ${showSolo ? leagueRankPanel("Solo/Duo", player, "solo") : ""}
             ${showFlex ? leagueRankPanel("Flex", player, "flex") : ""}
           </div>
 
+          ${document.body.dataset.page === "players" ? compactMatchHistory(insights.matches) + "</div>" : ""}
           <div class="player-form-column">
           <div class="league-record">
             <strong>${escapeHtml(summary ? percentText(summary.winRate) : percentText(player.soloWr))}</strong>
@@ -1330,7 +1332,21 @@
       .sort((a, b) => b[1] - a[1] || (championRecency.get(a[0]) || 0) - (championRecency.get(b[0]) || 0))
       .map(([name, games]) => ({ name, games }));
 
-    return { roles, champions };
+    return { roles, champions, matches };
+  }
+
+  function compactMatchHistory(matches) {
+    const rows = matches.map((match) => `
+      <li>
+        <img loading="lazy" src="${escapeAttr(championIcon(match.champion, match.gameVersion))}" alt="">
+        <div><b>${escapeHtml(match.champion)}</b><small>${escapeHtml(formatGmt7DateTime(match.gameStart))}</small></div>
+        <div><b class="history-${match.result === "Win" ? "win" : "loss"}">${escapeHtml(match.result)}</b>
+          <small>${escapeHtml(match.queueLabel.replace(/^Ranked /, ""))}</small></div>
+        <span title="Kills / deaths / assists">${match.kills}/${match.deaths}/${match.assists}</span>
+      </li>`).join("");
+    return `<section class="league-extra compact-history"><span>Match History</span>
+      ${rows ? `<ol tabindex="0" aria-label="Recent ranked matches for the selected season">${rows}</ol>`
+        : "<small>No ranked matches this season.</small>"}</section>`;
   }
 
   function normalizeRole(role) {
