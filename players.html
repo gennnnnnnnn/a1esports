@@ -41,11 +41,15 @@
       .player-grid .player-rank-column { grid-area: ranks; min-width: 0; }
       .player-grid .player-rank-column .league-ranks { margin-top: 0; }
       .compact-history ol { margin: 0; padding: 0; list-style: none; max-height: 220px; overflow-y: auto; scrollbar-width: thin; }
-      .compact-history li { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto auto; align-items: center; gap: 5px; padding: 6px 0; font-size: .69rem; border-bottom: 1px solid #343941; }
-      .compact-history li img { width: 24px; height: 24px; border-radius: 3px; }
+      .compact-history li { display: grid; grid-template-columns: 24px 18px 1fr auto; align-items: center; gap: 4px 6px; padding: 5px; margin-bottom: 3px; font-size: .69rem; border-left: 3px solid transparent; }
+      .compact-history .history-pick { width: 24px; height: 24px; border-radius: 3px; }
+      .compact-history .history-role { width: 18px; height: 18px; }
+      .compact-history .history-loadout { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 3px; }
+      .history-loadout > div { display: flex; gap: 2px; }
+      .history-loadout :is(.spell-slot,.item-slot) { width: 18px; height: 18px; }
       .compact-history small { display: block; color: #aeb5bf; font-size: .62rem; }
-      .compact-history .history-win { color: #5bf2a8; }
-      .compact-history .history-loss { color: #ff7275; }
+      .compact-history li[data-result="Win"] { border-color: #5bf2a8; background: rgb(91 242 168 / 8%); }
+      .compact-history li[data-result="Loss"] { border-color: #ff7275; background: rgb(255 114 117 / 8%); }
       .player-grid .queue-title { text-align: center; margin-bottom: 0; }
       .player-grid .league-card-body .queue-title,
       .player-grid .league-card-body .form-radar-header,
@@ -283,7 +287,7 @@
     </footer>
 
     <script src="js/config.example.js?v=20261009-6"></script>
-    <script src="js/app.js?v=20261205-1"></script>
+    <script src="js/app.js?v=20261205-2"></script>
     <script>
       (() => {
         const RECENT_LIMIT = 20;

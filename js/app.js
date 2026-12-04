@@ -1336,14 +1336,19 @@
   }
 
   function compactMatchHistory(matches) {
-    const rows = matches.map((match) => `
-      <li>
-        <img loading="lazy" src="${escapeAttr(championIcon(match.champion, match.gameVersion))}" alt="">
-        <div><b>${escapeHtml(match.champion)}</b><small>${escapeHtml(formatGmt7DateTime(match.gameStart))}</small></div>
-        <div><b class="history-${match.result === "Win" ? "win" : "loss"}">${escapeHtml(match.result)}</b>
-          <small>${escapeHtml(match.queueLabel.replace(/^Ranked /, ""))}</small></div>
+    const rows = matches.map((match) => {
+      const role = normalizeRole(match.role);
+      return `<li data-result="${escapeAttr(match.result)}" aria-label="${escapeAttr(match.result)}">
+        <img class="history-pick" loading="lazy" src="${escapeAttr(championIcon(match.champion, match.gameVersion))}" alt="${escapeAttr(match.champion)}">
+        ${role ? `<img class="history-role" src="${escapeAttr(roleIcon(role))}" alt="${escapeAttr(roleLabel(role))}" title="${escapeAttr(roleLabel(role))}">` : '<span title="Position unavailable">?</span>'}
+        <small>${escapeHtml(match.queueLabel.replace(/^Ranked /, ""))}</small>
         <span title="Kills / deaths / assists">${match.kills}/${match.deaths}/${match.assists}</span>
-      </li>`).join("");
+        <div class="history-loadout">
+          <div>${matchBuild(match).map((id, i) => itemSlot(id, i, match.gameVersion)).join("")}</div>
+          <div>${matchSpells(match).map((id) => spellSlot(id, match.gameVersion)).join("")}</div>
+        </div>
+      </li>`;
+    }).join("");
     return `<section class="league-extra compact-history"><span>Match History</span>
       ${rows ? `<ol tabindex="0" aria-label="Recent ranked matches for the selected season">${rows}</ol>`
         : "<small>No ranked matches this season.</small>"}</section>`;
