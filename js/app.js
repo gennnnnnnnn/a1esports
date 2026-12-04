@@ -653,7 +653,7 @@
     const text = end ? (remaining > 0 ? countdownText(remaining) : "Season ended") : "End date TBA";
     const label = season ? `${season.label} · GMT+7` : "Season · GMT+7";
     const title = end
-      ? `Ends ${formatGmt7DateTime(end, { includeYear: true })}`
+      ? `Ends ${formatGmt7DateTime(end, { includeYear: true })}${season?.key === "2026-S3" ? " (expected; based on client countdown)" : ""}`
       : `${season?.label || "Season"} end date has not been announced`;
 
     nodes.forEach((node) => {
@@ -708,7 +708,9 @@
           ? Number(currentSeason.key.split("-S")[1]) || 3
           : 3;
         for (let block = 1; block <= lastBlock; block += 1) {
-          const season = seasonOf(new Date(Date.UTC(year, block === 1 ? 0 : block === 2 ? 4 : 8, 1)));
+          const season = seasonOf(year === 2027 && block === 1
+            ? new Date(Date.UTC(2027, 0, 7))
+            : new Date(Date.UTC(year, block === 1 ? 0 : block === 2 ? 4 : 8, 1)));
           byKey.set(season.key, season);
         }
       }
@@ -729,7 +731,8 @@
   function seasonOf(dateLike) {
     const date = new Date(dateLike);
     const safe = Number.isNaN(date.getTime()) ? new Date() : date;
-    const year = safe.getUTCFullYear();
+    const year = safe >= new Date(Date.UTC(2027, 0, 1)) && safe < new Date(Date.UTC(2027, 0, 6, 17))
+      ? 2026 : safe.getUTCFullYear();
     const official2026 = year === 2026 ? [
       {
         block: 1,
@@ -748,9 +751,9 @@
       {
         block: 3,
         start: new Date(Date.UTC(2026, 6, 29, 5)),
-        end: new Date(Date.UTC(2027, 0, 1)),
-        countdownEnd: null,
-        range: "Jul 29 onward"
+        end: new Date(Date.UTC(2027, 0, 6, 17)),
+        countdownEnd: new Date(Date.UTC(2027, 0, 6, 16, 59, 59)),
+        range: "Jul 29-Jan 6, 2027"
       }
     ].find((season) => safe >= season.start && safe < season.end) : null;
 
@@ -769,7 +772,9 @@
     const block = month < 4 ? 1 : month < 8 ? 2 : 3;
     const startMonth = block === 1 ? 0 : block === 2 ? 4 : 8;
     const endMonth = block === 1 ? 4 : block === 2 ? 8 : 12;
-    const start = new Date(Date.UTC(year, startMonth, 1));
+    const start = year === 2027 && block === 1
+      ? new Date(Date.UTC(2027, 0, 6, 17))
+      : new Date(Date.UTC(year, startMonth, 1));
     const end = new Date(Date.UTC(year, endMonth, 1));
     const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
