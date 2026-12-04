@@ -382,7 +382,7 @@
     </footer>
 
     <script src="js/config.example.js?v=20261009-6"></script>
-    <script src="js/app.js?v=20261108-1"></script>
+    <script src="js/app.js?v=20261204-1"></script>
     <script>
       (() => {
         const SEASON_STORAGE_KEY = "riftLabSeasonKey";
@@ -449,11 +449,12 @@
         function seasonOf(dateLike) {
           const date = new Date(dateLike);
           const safe = Number.isNaN(date.getTime()) ? new Date() : date;
-          const year = safe.getUTCFullYear();
+          const year = safe >= new Date(Date.UTC(2027, 0, 1)) && safe < new Date(Date.UTC(2027, 0, 6, 17))
+            ? 2026 : safe.getUTCFullYear();
           const official2026 = year === 2026 ? [
             { block: 1, start: new Date(Date.UTC(2026, 0, 1)), end: new Date(Date.UTC(2026, 3, 29, 5)), range: "Jan 8-Apr 28" },
             { block: 2, start: new Date(Date.UTC(2026, 3, 29, 5)), end: new Date(Date.UTC(2026, 6, 29, 5)), range: "Apr 29-Jul 28" },
-            { block: 3, start: new Date(Date.UTC(2026, 6, 29, 5)), end: new Date(Date.UTC(2027, 0, 1)), range: "Jul 29 onward" }
+            { block: 3, start: new Date(Date.UTC(2026, 6, 29, 5)), end: new Date(Date.UTC(2027, 0, 6, 17)), range: "Jul 29-Jan 6, 2027" }
           ].find((season) => safe >= season.start && safe < season.end) : null;
 
           if (official2026) {
@@ -470,7 +471,9 @@
           const startMonth = (block - 1) * 4;
           const endMonth = startMonth + 3;
           const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-          const start = new Date(Date.UTC(year, startMonth, 1, 0, 0, 0));
+          const start = year === 2027 && block === 1
+            ? new Date(Date.UTC(2027, 0, 6, 17))
+            : new Date(Date.UTC(year, startMonth, 1, 0, 0, 0));
           const end = new Date(Date.UTC(year, endMonth + 1, 1, 0, 0, 0));
           return {
             key: `${year}-S${block}`,

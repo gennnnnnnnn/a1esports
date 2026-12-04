@@ -36,11 +36,11 @@ function seasonWindowsForYear(year) {
     return [
       { label: "2026 Season 1", start: new Date(Date.UTC(2026, 0, 8, 5)), end: new Date(Date.UTC(2026, 3, 29, 5)) },
       { label: "2026 Season 2", start: new Date(Date.UTC(2026, 3, 29, 5)), end: new Date(Date.UTC(2026, 6, 29, 5)) },
-      { label: "2026 Season 3", start: new Date(Date.UTC(2026, 6, 29, 5)), end: new Date(Date.UTC(2027, 0, 1)) }
+      { label: "2026 Season 3", start: new Date(Date.UTC(2026, 6, 29, 5)), end: new Date(Date.UTC(2027, 0, 6, 17)) }
     ];
   }
   return [
-    { label: `${year} Season 1`, start: new Date(Date.UTC(year, 0, 1)), end: new Date(Date.UTC(year, 4, 1)) },
+    { label: `${year} Season 1`, start: year === 2027 ? new Date(Date.UTC(2027, 0, 6, 17)) : new Date(Date.UTC(year, 0, 1)), end: new Date(Date.UTC(year, 4, 1)) },
     { label: `${year} Season 2`, start: new Date(Date.UTC(year, 4, 1)), end: new Date(Date.UTC(year, 8, 1)) },
     { label: `${year} Season 3`, start: new Date(Date.UTC(year, 8, 1)), end: new Date(Date.UTC(year + 1, 0, 1)) }
   ];
