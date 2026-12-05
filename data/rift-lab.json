@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:22:59.468Z",
+  "updatedAt": "2026-12-05T07:28:10.787Z",
   "source": {
     "provider": "GitHub Actions",
     "accountRegion": "asia",
@@ -29,10 +29,10 @@
       "level": 589,
       "soloTier": "PLATINUM",
       "soloRank": "I",
-      "soloLp": 76,
-      "soloWins": 85,
+      "soloLp": 95,
+      "soloWins": 86,
       "soloLosses": 91,
-      "soloWr": 48.3,
+      "soloWr": 48.59,
       "flexTier": "EMERALD",
       "flexRank": "I",
       "flexLp": 1,
@@ -195,10 +195,10 @@
       "level": 313,
       "soloTier": "GOLD",
       "soloRank": "II",
-      "soloLp": 6,
-      "soloWins": 16,
+      "soloLp": 30,
+      "soloWins": 17,
       "soloLosses": 30,
-      "soloWr": 34.78,
+      "soloWr": 36.17,
       "flexTier": "SILVER",
       "flexRank": "II",
       "flexLp": 21,
@@ -250,9 +250,9 @@
     {
       "player": "Road to the Top#A1E",
       "games": 20,
-      "wins": 9,
-      "losses": 11,
-      "winRate": 45
+      "wins": 10,
+      "losses": 10,
+      "winRate": 50
     },
     {
       "player": "Vua Bịp Gia Lai#7777",
@@ -299,9 +299,9 @@
     {
       "player": "Đéo chơi Aram#6887",
       "games": 20,
-      "wins": 9,
-      "losses": 11,
-      "winRate": 45
+      "wins": 10,
+      "losses": 10,
+      "winRate": 50
     },
     {
       "player": "ANTI BORNG#1152",
@@ -313,16 +313,16 @@
   ],
   "latestNotes": [
     {
-      "date": "2026-12-05T07:22:59.467Z",
+      "date": "2026-12-05T07:28:10.787Z",
       "player": "Road to the Top#A1E",
       "scope": "Last 20 ranked games",
-      "summary": "Road to the Top#A1E: last 20 games, 9W-11L, avg KDA 3.05, CS/min 5.17, vision/min 1.06.",
+      "summary": "Road to the Top#A1E: last 20 games, 10W-10L, avg KDA 3.25, CS/min 5.32, vision/min 1.06.",
       "strengths": "Good fight conversion and survival.",
-      "weaknesses": "Death count is too high.",
+      "weaknesses": "Main issue is likely macro timing, not pure mechanics.",
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-05T07:22:59.468Z",
+      "date": "2026-12-05T07:28:10.787Z",
       "player": "Vua Bịp Gia Lai#7777",
       "scope": "Last 20 ranked games",
       "summary": "Vua Bịp Gia Lai#7777: last 20 games, 10W-10L, avg KDA 2.09, CS/min 7.49, vision/min 0.81.",
@@ -331,7 +331,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-05T07:22:59.468Z",
+      "date": "2026-12-05T07:28:10.787Z",
       "player": "Tian laoshi#2252",
       "scope": "Last 20 ranked games",
       "summary": "Tian laoshi#2252: last 20 games, 7W-13L, avg KDA 2.46, CS/min 6.56, vision/min 0.87.",
@@ -340,7 +340,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-05T07:22:59.468Z",
+      "date": "2026-12-05T07:28:10.787Z",
       "player": "Hốc Văn Trưởng#1207",
       "scope": "Last 20 ranked games",
       "summary": "Hốc Văn Trưởng#1207: last 20 games, 8W-12L, avg KDA 2.93, CS/min 7.66, vision/min 1.40.",
@@ -349,7 +349,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-05T07:22:59.468Z",
+      "date": "2026-12-05T07:28:10.787Z",
       "player": "HoangLiuMu#2252",
       "scope": "Last 20 ranked games",
       "summary": "HoangLiuMu#2252: last 20 games, 8W-12L, avg KDA 4.46, CS/min 6.40, vision/min 1.17.",
@@ -358,7 +358,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-05T07:22:59.468Z",
+      "date": "2026-12-05T07:28:10.787Z",
       "player": "25 Tuổi Lấy Vợ#1207",
       "scope": "Last 20 ranked games",
       "summary": "25 Tuổi Lấy Vợ#1207: last 20 games, 10W-10L, avg KDA 3.32, CS/min 7.16, vision/min 1.19.",
@@ -367,7 +367,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-05T07:22:59.468Z",
+      "date": "2026-12-05T07:28:10.787Z",
       "player": "ĐấuTônCườngGiả#skepy",
       "scope": "Last 20 ranked games",
       "summary": "ĐấuTônCườngGiả#skepy: last 20 games, 11W-9L, avg KDA 3.94, CS/min 7.38, vision/min 0.92.",
@@ -376,16 +376,16 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-05T07:22:59.468Z",
+      "date": "2026-12-05T07:28:10.787Z",
       "player": "Đéo chơi Aram#6887",
       "scope": "Last 20 ranked games",
-      "summary": "Đéo chơi Aram#6887: last 20 games, 9W-11L, avg KDA 2.55, CS/min 5.39, vision/min 0.93.",
+      "summary": "Đéo chơi Aram#6887: last 20 games, 10W-10L, avg KDA 2.48, CS/min 5.40, vision/min 0.91.",
       "strengths": "Some useful moments, but consistency is not there yet.",
       "weaknesses": "Main issue is likely macro timing, not pure mechanics.",
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-05T07:22:59.468Z",
+      "date": "2026-12-05T07:28:10.787Z",
       "player": "ANTI BORNG#1152",
       "scope": "Last 20 ranked games",
       "summary": "ANTI BORNG#1152: last 20 games, 16W-4L, avg KDA 4.25, CS/min 7.55, vision/min 0.93.",
@@ -395,6 +395,116 @@
     }
   ],
   "matches": [
+    {
+      "matchStatVersion": 2,
+      "matchId": "VN2_1662044083",
+      "gameStart": "2026-12-05T07:01:07.700Z",
+      "gameVersion": "16.23.841.8428",
+      "queueId": 420,
+      "queueLabel": "Ranked Solo/Duo",
+      "durationMin": 23.85,
+      "player": "Road to the Top#A1E",
+      "playerPuuid": "1Eg1doQnS4_-9SmgjzXlgX4287ZTxPuGTRJandjanA_MaL2jKmfN5JKJLt3PEQyfnp5JonNCzFq6XA",
+      "riotId": "Road to the Top#A1E",
+      "champion": "Yone",
+      "role": "MIDDLE",
+      "result": "Win",
+      "kills": 3,
+      "deaths": 1,
+      "assists": 2,
+      "kda": 5,
+      "cs": 224,
+      "csMin": 9.39,
+      "visionScore": 11,
+      "visionMin": 0.46,
+      "damage": 16866,
+      "damageMin": 707.17,
+      "teamKills": 26,
+      "teamDamage": 77051,
+      "killParticipation": 19.23,
+      "damageShare": 21.89,
+      "teamDeaths": 20,
+      "deathShare": 5,
+      "gold": 10102,
+      "goldMin": 423.56,
+      "wardsPlaced": 9,
+      "wardsPlacedMin": 0.38,
+      "wardsKilled": 1,
+      "wardsKilledMin": 0.04,
+      "objectiveDamage": 14684,
+      "objectiveDamageMin": 615.68,
+      "items": [
+        3153,
+        1086,
+        6673,
+        3035,
+        1018,
+        3172,
+        3363
+      ],
+      "summonerSpells": [
+        3,
+        4
+      ],
+      "skinId": null,
+      "skinName": "",
+      "aiNote": "Clean win. Keep this pattern: controlled deaths, useful fights, no circus required."
+    },
+    {
+      "matchStatVersion": 2,
+      "matchId": "VN2_1662044083",
+      "gameStart": "2026-12-05T07:01:07.700Z",
+      "gameVersion": "16.23.841.8428",
+      "queueId": 420,
+      "queueLabel": "Ranked Solo/Duo",
+      "durationMin": 23.85,
+      "player": "Đéo chơi Aram#6887",
+      "playerPuuid": "cxXHRBwkAK4lrYCKZxNAfsvYSMtQDo4QF8ZLGVCUrVpIDt-Nwxrqhs5YS6FL7YkZOnZGYoeDCX8afg",
+      "riotId": "Đéo chơi Aram#6887",
+      "champion": "Kayn",
+      "role": "JUNGLE",
+      "result": "Win",
+      "kills": 2,
+      "deaths": 4,
+      "assists": 5,
+      "kda": 1.75,
+      "cs": 189,
+      "csMin": 7.92,
+      "visionScore": 22,
+      "visionMin": 0.92,
+      "damage": 8295,
+      "damageMin": 347.8,
+      "teamKills": 26,
+      "teamDamage": 77051,
+      "killParticipation": 26.92,
+      "damageShare": 10.77,
+      "teamDeaths": 20,
+      "deathShare": 20,
+      "gold": 9390,
+      "goldMin": 393.71,
+      "wardsPlaced": 6,
+      "wardsPlacedMin": 0.25,
+      "wardsKilled": 4,
+      "wardsKilledMin": 0.17,
+      "objectiveDamage": 39195,
+      "objectiveDamageMin": 1643.4,
+      "items": [
+        3133,
+        3111,
+        6699,
+        6696,
+        0,
+        0,
+        3364
+      ],
+      "summonerSpells": [
+        14,
+        11
+      ],
+      "skinId": null,
+      "skinName": "",
+      "aiNote": "Average game. Look for one repeated mistake, not ten excuses."
+    },
     {
       "matchStatVersion": 2,
       "matchId": "VN2_1661985681",
@@ -230161,7 +230271,7 @@
       "queue": "Solo/Duo",
       "matchId": "VN2_1515525419",
       "gameStart": "2026-07-25T16:42:10.988Z",
-      "capturedAt": "2026-12-05T07:22:59.793Z",
+      "capturedAt": "2026-12-05T07:28:11.027Z",
       "tier": "DIAMOND",
       "rank": "II",
       "lp": 75,
@@ -230193,7 +230303,7 @@
       "queue": "Solo/Duo",
       "matchId": "VN2_1521059461",
       "gameStart": "2026-07-29T16:12:58.775Z",
-      "capturedAt": "2026-12-05T07:22:59.698Z",
+      "capturedAt": "2026-12-05T07:28:10.953Z",
       "tier": "DIAMOND",
       "rank": "II",
       "lp": 75,
@@ -245801,14 +245911,46 @@
       "losses": 30,
       "score": 1406,
       "baseline": false
+    },
+    {
+      "player": "Road to the Top#A1E",
+      "playerPuuid": "1Eg1doQnS4_-9SmgjzXlgX4287ZTxPuGTRJandjanA_MaL2jKmfN5JKJLt3PEQyfnp5JonNCzFq6XA",
+      "queueId": 420,
+      "queue": "Solo/Duo",
+      "matchId": "VN2_1662044083",
+      "gameStart": "2026-12-05T07:01:07.700Z",
+      "capturedAt": "2026-12-05T07:28:10.938Z",
+      "tier": "PLATINUM",
+      "rank": "I",
+      "lp": 95,
+      "wins": 86,
+      "losses": 91,
+      "score": 1995,
+      "baseline": false
+    },
+    {
+      "player": "Đéo chơi Aram#6887",
+      "playerPuuid": "cxXHRBwkAK4lrYCKZxNAfsvYSMtQDo4QF8ZLGVCUrVpIDt-Nwxrqhs5YS6FL7YkZOnZGYoeDCX8afg",
+      "queueId": 420,
+      "queue": "Solo/Duo",
+      "matchId": "VN2_1662044083",
+      "gameStart": "2026-12-05T07:01:07.700Z",
+      "capturedAt": "2026-12-05T07:28:11.017Z",
+      "tier": "GOLD",
+      "rank": "II",
+      "lp": 30,
+      "wins": 17,
+      "losses": 30,
+      "score": 1430,
+      "baseline": false
     }
   ],
   "metrics": {
     "trackedPlayers": 9,
-    "importedMatches": 4177,
+    "importedMatches": 4179,
     "bestRecent": "ANTI BORNG#1152 80%",
     "highestSolo": "Hốc Văn Trưởng#1207 Master I 441 LP",
     "highestFlex": "Hốc Văn Trưởng#1207 Diamond I 75 LP",
-    "worstSolo": "Đéo chơi Aram#6887 35%"
+    "worstSolo": "Đéo chơi Aram#6887 36%"
   }
 }
