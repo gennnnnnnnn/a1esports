@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:31:52.957Z",
+  "updatedAt": "2026-12-20T14:37:12.573Z",
   "source": {
     "provider": "GitHub Actions",
     "accountRegion": "asia",
@@ -29,10 +29,10 @@
       "level": 590,
       "soloTier": "EMERALD",
       "soloRank": "IV",
-      "soloLp": 36,
-      "soloWins": 89,
+      "soloLp": 55,
+      "soloWins": 90,
       "soloLosses": 93,
-      "soloWr": 48.9,
+      "soloWr": 49.18,
       "flexTier": "EMERALD",
       "flexRank": "II",
       "flexLp": 78,
@@ -239,10 +239,10 @@
       "level": 1359,
       "soloTier": "EMERALD",
       "soloRank": "I",
-      "soloLp": 13,
-      "soloWins": 50,
+      "soloLp": 34,
+      "soloWins": 51,
       "soloLosses": 56,
-      "soloWr": 47.17,
+      "soloWr": 47.66,
       "flexTier": "EMERALD",
       "flexRank": "I",
       "flexLp": 95,
@@ -272,9 +272,9 @@
     {
       "player": "Road to the Top#A1E",
       "games": 20,
-      "wins": 10,
-      "losses": 10,
-      "winRate": 50
+      "wins": 11,
+      "losses": 9,
+      "winRate": 55
     },
     {
       "player": "Vua Bịp Gia Lai#7777",
@@ -335,23 +335,23 @@
     {
       "player": "Jinbe#2303",
       "games": 20,
-      "wins": 9,
-      "losses": 11,
-      "winRate": 45
+      "wins": 10,
+      "losses": 10,
+      "winRate": 50
     }
   ],
   "latestNotes": [
     {
-      "date": "2026-12-20T14:31:52.955Z",
+      "date": "2026-12-20T14:37:12.572Z",
       "player": "Road to the Top#A1E",
       "scope": "Last 20 ranked games",
-      "summary": "Road to the Top#A1E: last 20 games, 10W-10L, avg KDA 3.11, CS/min 5.26, vision/min 1.05.",
+      "summary": "Road to the Top#A1E: last 20 games, 11W-9L, avg KDA 3.20, CS/min 5.31, vision/min 1.07.",
       "strengths": "Good fight conversion and survival.",
       "weaknesses": "Death count is too high.",
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-20T14:31:52.956Z",
+      "date": "2026-12-20T14:37:12.572Z",
       "player": "Vua Bịp Gia Lai#7777",
       "scope": "Last 20 ranked games",
       "summary": "Vua Bịp Gia Lai#7777: last 20 games, 9W-11L, avg KDA 2.27, CS/min 7.37, vision/min 0.83.",
@@ -360,7 +360,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-20T14:31:52.956Z",
+      "date": "2026-12-20T14:37:12.572Z",
       "player": "Tian laoshi#2252",
       "scope": "Last 20 ranked games",
       "summary": "Tian laoshi#2252: last 20 games, 7W-13L, avg KDA 2.58, CS/min 6.74, vision/min 0.87.",
@@ -369,7 +369,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-20T14:31:52.956Z",
+      "date": "2026-12-20T14:37:12.572Z",
       "player": "Hốc Văn Trưởng#1207",
       "scope": "Last 20 ranked games",
       "summary": "Hốc Văn Trưởng#1207: last 20 games, 8W-12L, avg KDA 2.93, CS/min 7.66, vision/min 1.40.",
@@ -378,7 +378,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-20T14:31:52.956Z",
+      "date": "2026-12-20T14:37:12.572Z",
       "player": "HoangLiuMu#2252",
       "scope": "Last 20 ranked games",
       "summary": "HoangLiuMu#2252: last 20 games, 8W-12L, avg KDA 4.46, CS/min 6.40, vision/min 1.17.",
@@ -387,7 +387,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-20T14:31:52.956Z",
+      "date": "2026-12-20T14:37:12.573Z",
       "player": "25 Tuổi Lấy Vợ#1207",
       "scope": "Last 20 ranked games",
       "summary": "25 Tuổi Lấy Vợ#1207: last 20 games, 8W-12L, avg KDA 3.27, CS/min 7.28, vision/min 1.15.",
@@ -396,7 +396,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-20T14:31:52.956Z",
+      "date": "2026-12-20T14:37:12.573Z",
       "player": "ĐấuTônCườngGiả#skepy",
       "scope": "Last 20 ranked games",
       "summary": "ĐấuTônCườngGiả#skepy: last 20 games, 10W-10L, avg KDA 2.91, CS/min 7.28, vision/min 0.93.",
@@ -405,7 +405,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-20T14:31:52.956Z",
+      "date": "2026-12-20T14:37:12.573Z",
       "player": "Đéo chơi Aram#6887",
       "scope": "Last 20 ranked games",
       "summary": "Đéo chơi Aram#6887: last 20 games, 11W-9L, avg KDA 3.37, CS/min 6.98, vision/min 1.20.",
@@ -414,7 +414,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-20T14:31:52.957Z",
+      "date": "2026-12-20T14:37:12.573Z",
       "player": "ANTI BORNG#1152",
       "scope": "Last 20 ranked games",
       "summary": "ANTI BORNG#1152: last 20 games, 16W-4L, avg KDA 4.25, CS/min 7.55, vision/min 0.93.",
@@ -423,16 +423,126 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-20T14:31:52.957Z",
+      "date": "2026-12-20T14:37:12.573Z",
       "player": "Jinbe#2303",
       "scope": "Last 20 ranked games",
-      "summary": "Jinbe#2303: last 20 games, 9W-11L, avg KDA 4.70, CS/min 6.35, vision/min 1.23.",
+      "summary": "Jinbe#2303: last 20 games, 10W-10L, avg KDA 4.75, CS/min 6.59, vision/min 1.13.",
       "strengths": "Good fight conversion and survival.",
       "weaknesses": "Death count is too high.",
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     }
   ],
   "matches": [
+    {
+      "matchStatVersion": 2,
+      "matchId": "VN2_1678589432",
+      "gameStart": "2026-12-20T14:04:35.651Z",
+      "gameVersion": "16.24.846.9498",
+      "queueId": 420,
+      "queueLabel": "Ranked Solo/Duo",
+      "durationMin": 31.37,
+      "player": "Road to the Top#A1E",
+      "playerPuuid": "1Eg1doQnS4_-9SmgjzXlgX4287ZTxPuGTRJandjanA_MaL2jKmfN5JKJLt3PEQyfnp5JonNCzFq6XA",
+      "riotId": "Road to the Top#A1E",
+      "champion": "Ahri",
+      "role": "MIDDLE",
+      "result": "Win",
+      "kills": 14,
+      "deaths": 7,
+      "assists": 12,
+      "kda": 3.71,
+      "cs": 211,
+      "csMin": 6.73,
+      "visionScore": 40,
+      "visionMin": 1.28,
+      "damage": 32111,
+      "damageMin": 1023.73,
+      "teamKills": 52,
+      "teamDamage": 157812,
+      "killParticipation": 50,
+      "damageShare": 20.35,
+      "teamDeaths": 37,
+      "deathShare": 18.92,
+      "gold": 14898,
+      "goldMin": 474.96,
+      "wardsPlaced": 21,
+      "wardsPlacedMin": 0.67,
+      "wardsKilled": 1,
+      "wardsKilledMin": 0.03,
+      "objectiveDamage": 10904,
+      "objectiveDamageMin": 347.63,
+      "items": [
+        3100,
+        0,
+        3157,
+        3089,
+        3118,
+        3171,
+        3363
+      ],
+      "summonerSpells": [
+        14,
+        4
+      ],
+      "skinId": null,
+      "skinName": "",
+      "aiNote": "Average game. Look for one repeated mistake, not ten excuses."
+    },
+    {
+      "matchStatVersion": 2,
+      "matchId": "VN2_1678589432",
+      "gameStart": "2026-12-20T14:04:35.651Z",
+      "gameVersion": "16.24.846.9498",
+      "queueId": 420,
+      "queueLabel": "Ranked Solo/Duo",
+      "durationMin": 31.37,
+      "player": "Jinbe#2303",
+      "playerPuuid": "uzYxOwI9Rka1wklTrkY48SG8N38xxcUQiMNXg0irfoCFxddtRIwRDt3fmaJsiju3iKHCZtP4B4VAiQ",
+      "riotId": "Jinbe#2303",
+      "champion": "Lucian",
+      "role": "BOTTOM",
+      "result": "Win",
+      "kills": 11,
+      "deaths": 14,
+      "assists": 20,
+      "kda": 2.21,
+      "cs": 213,
+      "csMin": 6.79,
+      "visionScore": 26,
+      "visionMin": 0.83,
+      "damage": 39534,
+      "damageMin": 1260.38,
+      "teamKills": 52,
+      "teamDamage": 157812,
+      "killParticipation": 59.62,
+      "damageShare": 25.05,
+      "teamDeaths": 37,
+      "deathShare": 37.84,
+      "gold": 16694,
+      "goldMin": 532.22,
+      "wardsPlaced": 10,
+      "wardsPlacedMin": 0.32,
+      "wardsKilled": 7,
+      "wardsKilledMin": 0.22,
+      "objectiveDamage": 18894,
+      "objectiveDamageMin": 602.36,
+      "items": [
+        3031,
+        3508,
+        6675,
+        3036,
+        0,
+        0,
+        3363
+      ],
+      "summonerSpells": [
+        4,
+        3
+      ],
+      "skinId": null,
+      "skinName": "",
+      "aiNote": "Too many deaths. Review the first 3 avoidable deaths."
+    },
     {
       "matchStatVersion": 2,
       "matchId": "VN2_1678556097",
@@ -239219,7 +239329,7 @@
       "queue": "Solo/Duo",
       "matchId": "VN2_1515525419",
       "gameStart": "2026-07-25T16:42:10.988Z",
-      "capturedAt": "2026-12-20T14:31:53.334Z",
+      "capturedAt": "2026-12-20T14:37:12.833Z",
       "tier": "DIAMOND",
       "rank": "II",
       "lp": 75,
@@ -239251,7 +239361,7 @@
       "queue": "Solo/Duo",
       "matchId": "VN2_1521059461",
       "gameStart": "2026-07-29T16:12:58.775Z",
-      "capturedAt": "2026-12-20T14:31:53.200Z",
+      "capturedAt": "2026-12-20T14:37:12.756Z",
       "tier": "DIAMOND",
       "rank": "II",
       "lp": 75,
@@ -255915,11 +256025,43 @@
       "losses": 102,
       "score": 2395,
       "baseline": false
+    },
+    {
+      "player": "Road to the Top#A1E",
+      "playerPuuid": "1Eg1doQnS4_-9SmgjzXlgX4287ZTxPuGTRJandjanA_MaL2jKmfN5JKJLt3PEQyfnp5JonNCzFq6XA",
+      "queueId": 420,
+      "queue": "Solo/Duo",
+      "matchId": "VN2_1678589432",
+      "gameStart": "2026-12-20T14:04:35.651Z",
+      "capturedAt": "2026-12-20T14:37:12.741Z",
+      "tier": "EMERALD",
+      "rank": "IV",
+      "lp": 55,
+      "wins": 90,
+      "losses": 93,
+      "score": 2055,
+      "baseline": false
+    },
+    {
+      "player": "Jinbe#2303",
+      "playerPuuid": "uzYxOwI9Rka1wklTrkY48SG8N38xxcUQiMNXg0irfoCFxddtRIwRDt3fmaJsiju3iKHCZtP4B4VAiQ",
+      "queueId": 420,
+      "queue": "Solo/Duo",
+      "matchId": "VN2_1678589432",
+      "gameStart": "2026-12-20T14:04:35.651Z",
+      "capturedAt": "2026-12-20T14:37:12.841Z",
+      "tier": "EMERALD",
+      "rank": "I",
+      "lp": 34,
+      "wins": 51,
+      "losses": 56,
+      "score": 2334,
+      "baseline": false
     }
   ],
   "metrics": {
     "trackedPlayers": 10,
-    "importedMatches": 4341,
+    "importedMatches": 4343,
     "bestRecent": "ANTI BORNG#1152 80%",
     "highestSolo": "Hốc Văn Trưởng#1207 Master I 66 LP",
     "highestFlex": "Hốc Văn Trưởng#1207 Diamond II 75 LP",
