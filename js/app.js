@@ -538,7 +538,8 @@
       ? raw
       : ["item0", "item1", "item2", "item3", "item4", "item5", "item6"].map((key) => read(match, [key, key.toUpperCase()]));
 
-    const mission = toNumber(base[7] ?? read(match, ["missionItem", "roleBoundItem", "item7", "ITEM7", "Mission Item"])); return base
+    const mission = normalizeOptionalNumber(read(match, ["roleBoundItem", "missionItem", "item7", "ITEM7", "Mission Item"]) ?? base[7]);
+    return base
       .slice(0, 7)
       .map((item) => toNumber(item))
       .concat(Array(7).fill(0))
@@ -1335,16 +1336,30 @@
     return { roles, champions, matches };
   }
 
-  function formatDuration(durationMin) { const value = toNumber(durationMin); if (!value || value <= 0) return ""; const totalSeconds = Math.round(value * 60); return `${Math.floor(totalSeconds / 60)}:${String(totalSeconds % 60).padStart(2, "0")}`; } function compactMatchHistory(matches) {
+  function formatDuration(durationMin) {
+    const value = toNumber(durationMin);
+    if (!value || value <= 0) return "";
+    const totalSeconds = Math.round(value * 60);
+    return `${Math.floor(totalSeconds / 60)}:${String(totalSeconds % 60).padStart(2, "0")}`;
+  }
+
+  function compactMatchHistory(matches) {
+    // Riot stores the trinket after the six inventory items. Show it above the role quest slot.
+    const slotOrder = [0, 1, 2, 6, 3, 4, 5, 7];
     const rows = matches.map((match) => {
-      const role = normalizeRole(match.role); const queue = escapeHtml(match.queueLabel.replace(/^Ranked /, "")); const duration = formatDuration(match.durationMin);
+      const queue = escapeHtml(match.queueLabel.replace(/^Ranked /, ""));
+      const duration = formatDuration(match.durationMin);
+      const build = matchBuild(match);
       return `<li data-result="${escapeAttr(match.result)}" aria-label="${escapeAttr(match.result)}">
         <img class="history-pick" loading="lazy" src="${escapeAttr(championIcon(match.champion, match.gameVersion))}" alt="${escapeAttr(match.champion)}">
-        ${role ? `<img class="history-role" src="${escapeAttr(roleIcon(role))}" alt="${escapeAttr(roleLabel(role))}" title="${escapeAttr(roleLabel(role))}">` : '<span class="history-role" title="Position unavailable">?</span>'}
-        <div class="history-meta"><small>${queue}${duration ? ` · ${duration}` : ""}</small><span class="history-kda" title="Kills / deaths / assists">${match.kills}/${match.deaths}/${match.assists}</span></div>
+        <div class="history-meta">
+          <small title="${queue}">${queue}</small>
+          ${duration ? `<small title="Match duration">${duration}</small>` : ""}
+          <span class="history-kda" title="Kills / deaths / assists">${match.kills}/${match.deaths}/${match.assists}</span>
+        </div>
         <div class="history-loadout">
           <div class="history-spells">${matchSpells(match).map((id) => spellSlot(id, match.gameVersion)).join("")}</div>
-          <div class="history-items">${matchBuild(match).map((id, i) => itemSlot(id, i, match.gameVersion)).join("")}</div>
+          <div class="history-items">${slotOrder.map((index) => itemSlot(build[index], index, match.gameVersion)).join("")}</div>
         </div>
       </li>`;
     }).join("");
@@ -1403,12 +1418,15 @@
 
   function itemSlot(itemId, index, gameVersion) {
     const id = toNumber(itemId);
+    const type = index === 6 ? "trinket" : index === 7 ? "mission" : "";
+    const label = { trinket: "Trinket", mission: "Role quest item" }[type] || "Item";
     if (!id) {
-      return `<span class="item-slot empty${index === 7 ? " mission" : ""}" title="${index === 6 ? "No trinket" : index === 7 ? "No mission item" : "Empty item slot"}"></span>`;
+      const title = index === 7 && itemId == null ? "Role quest item unavailable" : `No ${label.toLowerCase()}`;
+      return `<span class="item-slot ${type} empty" title="${title}"></span>`;
     }
 
     return `
-      <span class="item-slot ${index === 6 ? "trinket" : index === 7 ? "mission" : ""}" title="${escapeHtml(index === 6 ? `Trinket ${id}` : index === 7 ? `Mission ${id}` : `Item ${id}`)}">
+      <span class="item-slot ${type}" title="${escapeHtml(`${label} ${id}`)}">
         <img src="${escapeHtml(itemIcon(id, gameVersion))}" alt="" onerror="this.parentElement.classList.add('empty');this.remove()">
       </span>
     `;
@@ -1416,7 +1434,7 @@
 
   function matchBuild(match) {
     const items = Array.isArray(match.items) ? match.items : [];
-    return items.length ? items.slice(0, 8).concat(Array(8).fill(0)).slice(0, 8) : [];
+    return items.length ? items.slice(0, 8).concat(Array(8).fill(null)).slice(0, 8) : [];
   }
 
   function itemIcon(itemId, gameVersion) {
