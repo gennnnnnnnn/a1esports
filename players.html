@@ -41,13 +41,13 @@
       .player-grid .player-rank-column { grid-area: ranks; min-width: 0; }
       .player-grid .player-rank-column .league-ranks { margin-top: 0; }
       .compact-history ol { margin: 0; padding: 0; list-style: none; max-height: 220px; overflow-y: auto; scrollbar-width: thin; }
-      .compact-history li { display: grid; grid-template-columns: 24px 18px 1fr auto; align-items: center; gap: 4px 6px; padding: 5px; margin-bottom: 3px; font-size: .69rem; }
+      .compact-history li { display: grid; grid-template-columns: 24px 18px minmax(0, 1fr) auto; align-items: center; gap: 4px 6px; padding: 5px; margin-bottom: 3px; font-size: .69rem; }
       .compact-history .history-pick { width: 24px; height: 24px; border-radius: 3px; }
-      .compact-history .history-role { width: 18px; height: 18px; }
-      .compact-history .history-loadout { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 3px; }
-      .history-loadout > div { display: flex; gap: 2px; }
-      .history-loadout :is(.spell-slot,.item-slot) { width: 18px; height: 18px; }
-      .compact-history small { display: block; color: #aeb5bf; font-size: .62rem; }
+      .compact-history .history-role { width: 18px; height: 18px; display: inline-grid; place-items: center; } .compact-history .history-meta { min-width: 0; display: flex; flex-direction: column; gap: 1px; } .compact-history .history-kda { font-weight: 700; line-height: 1.2; }
+      .compact-history .history-loadout { display: flex; align-items: center; justify-content: flex-end; gap: 4px; }
+      .compact-history .history-spells { display: grid; grid-template-columns: 18px; grid-auto-rows: 18px; gap: 2px; } .compact-history .history-items { display: grid; grid-template-columns: repeat(4, 18px); grid-auto-rows: 18px; gap: 2px; }
+      .history-loadout :is(.spell-slot,.item-slot) { width: 18px; height: 18px; } .history-loadout .item-slot.mission { border-color: rgba(242, 201, 76, 0.42); }
+      .compact-history small { display: block; color: #aeb5bf; font-size: .62rem; white-space: nowrap; }
       .compact-history li[data-result="Win"] { background-color: #184d37; }
       .compact-history li[data-result="Loss"] { background-color: #612d35; }
       .player-grid .queue-title { text-align: center; margin-bottom: 0; }
@@ -287,7 +287,7 @@
     </footer>
 
     <script src="js/config.example.js?v=20261009-6"></script>
-    <script src="js/app.js?v=20261205-3"></script>
+    <script src="js/app.js?v=20261223-1"></script>
     <script>
       (() => {
         const RECENT_LIMIT = 20;
