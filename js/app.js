@@ -534,15 +534,15 @@
 
   function normalizeItems(match) {
     const raw = read(match, ["items", "finalBuild", "build", "itemIds", "Item IDs"]);
-    const values = Array.isArray(raw)
+    const base = Array.isArray(raw)
       ? raw
       : ["item0", "item1", "item2", "item3", "item4", "item5", "item6"].map((key) => read(match, [key, key.toUpperCase()]));
 
-    return values
+    const mission = toNumber(base[7] ?? read(match, ["missionItem", "roleBoundItem", "item7", "ITEM7", "Mission Item"])); return base
       .slice(0, 7)
       .map((item) => toNumber(item))
       .concat(Array(7).fill(0))
-      .slice(0, 7);
+      .slice(0, 7).concat(mission);
   }
 
   function normalizeSummonerSpells(match) {
@@ -1335,17 +1335,16 @@
     return { roles, champions, matches };
   }
 
-  function compactMatchHistory(matches) {
+  function formatDuration(durationMin) { const value = toNumber(durationMin); if (!value || value <= 0) return ""; const totalSeconds = Math.round(value * 60); return `${Math.floor(totalSeconds / 60)}:${String(totalSeconds % 60).padStart(2, "0")}`; } function compactMatchHistory(matches) {
     const rows = matches.map((match) => {
-      const role = normalizeRole(match.role);
+      const role = normalizeRole(match.role); const queue = escapeHtml(match.queueLabel.replace(/^Ranked /, "")); const duration = formatDuration(match.durationMin);
       return `<li data-result="${escapeAttr(match.result)}" aria-label="${escapeAttr(match.result)}">
         <img class="history-pick" loading="lazy" src="${escapeAttr(championIcon(match.champion, match.gameVersion))}" alt="${escapeAttr(match.champion)}">
-        ${role ? `<img class="history-role" src="${escapeAttr(roleIcon(role))}" alt="${escapeAttr(roleLabel(role))}" title="${escapeAttr(roleLabel(role))}">` : '<span title="Position unavailable">?</span>'}
-        <small>${escapeHtml(match.queueLabel.replace(/^Ranked /, ""))}</small>
-        <span title="Kills / deaths / assists">${match.kills}/${match.deaths}/${match.assists}</span>
+        ${role ? `<img class="history-role" src="${escapeAttr(roleIcon(role))}" alt="${escapeAttr(roleLabel(role))}" title="${escapeAttr(roleLabel(role))}">` : '<span class="history-role" title="Position unavailable">?</span>'}
+        <div class="history-meta"><small>${queue}${duration ? ` · ${duration}` : ""}</small><span class="history-kda" title="Kills / deaths / assists">${match.kills}/${match.deaths}/${match.assists}</span></div>
         <div class="history-loadout">
-          <div>${matchBuild(match).map((id, i) => itemSlot(id, i, match.gameVersion)).join("")}</div>
-          <div>${matchSpells(match).map((id) => spellSlot(id, match.gameVersion)).join("")}</div>
+          <div class="history-spells">${matchSpells(match).map((id) => spellSlot(id, match.gameVersion)).join("")}</div>
+          <div class="history-items">${matchBuild(match).map((id, i) => itemSlot(id, i, match.gameVersion)).join("")}</div>
         </div>
       </li>`;
     }).join("");
@@ -1405,11 +1404,11 @@
   function itemSlot(itemId, index, gameVersion) {
     const id = toNumber(itemId);
     if (!id) {
-      return `<span class="item-slot empty" title="${index === 6 ? "No trinket" : "Empty item slot"}"></span>`;
+      return `<span class="item-slot empty${index === 7 ? " mission" : ""}" title="${index === 6 ? "No trinket" : index === 7 ? "No mission item" : "Empty item slot"}"></span>`;
     }
 
     return `
-      <span class="item-slot ${index === 6 ? "trinket" : ""}" title="${escapeHtml(index === 6 ? `Trinket ${id}` : `Item ${id}`)}">
+      <span class="item-slot ${index === 6 ? "trinket" : index === 7 ? "mission" : ""}" title="${escapeHtml(index === 6 ? `Trinket ${id}` : index === 7 ? `Mission ${id}` : `Item ${id}`)}">
         <img src="${escapeHtml(itemIcon(id, gameVersion))}" alt="" onerror="this.parentElement.classList.add('empty');this.remove()">
       </span>
     `;
@@ -1417,7 +1416,7 @@
 
   function matchBuild(match) {
     const items = Array.isArray(match.items) ? match.items : [];
-    return items.length ? items.slice(0, 7).concat(Array(7).fill(0)).slice(0, 7) : [];
+    return items.length ? items.slice(0, 8).concat(Array(8).fill(0)).slice(0, 8) : [];
   }
 
   function itemIcon(itemId, gameVersion) {
