@@ -1347,13 +1347,11 @@
     // Riot stores the trinket after the six inventory items. Show it above the role quest slot.
     const slotOrder = [0, 1, 2, 6, 3, 4, 5, 7];
     const rows = matches.map((match) => {
-      const role = normalizeRole(match.role);
       const queue = escapeHtml(match.queueLabel.replace(/^Ranked /, ""));
       const duration = formatDuration(match.durationMin);
       const build = matchBuild(match);
       return `<li data-result="${escapeAttr(match.result)}" aria-label="${escapeAttr(match.result)}">
         <img class="history-pick" loading="lazy" src="${escapeAttr(championIcon(match.champion, match.gameVersion))}" alt="${escapeAttr(match.champion)}">
-        ${role ? `<img class="history-role" src="${escapeAttr(roleIcon(role))}" alt="${escapeAttr(roleLabel(role))}" title="${escapeAttr(roleLabel(role))}">` : '<span class="history-role" title="Position unavailable">?</span>'}
         <div class="history-meta">
           <small title="${queue}">${queue}</small>
           ${duration ? `<small title="Match duration">${duration}</small>` : ""}

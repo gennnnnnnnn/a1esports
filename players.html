@@ -41,9 +41,8 @@
       .player-grid .player-rank-column { grid-area: ranks; min-width: 0; }
       .player-grid .player-rank-column .league-ranks { margin-top: 0; }
       .compact-history ol { margin: 0; padding: 0; list-style: none; max-height: 220px; overflow-y: auto; scrollbar-width: thin; }
-      .compact-history li { display: grid; grid-template-columns: 24px 18px minmax(0, 1fr) auto; align-items: center; gap: 4px; padding: 5px; margin-bottom: 3px; font-size: .69rem; }
+      .compact-history li { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; align-items: center; gap: 4px; padding: 5px; margin-bottom: 3px; font-size: .69rem; }
       .compact-history .history-pick { width: 24px; height: 24px; border-radius: 3px; }
-      .compact-history .history-role { width: 18px; height: 18px; display: inline-grid; place-items: center; }
       .compact-history .history-meta { min-width: 0; display: grid; gap: 1px; line-height: 1.15; }
       .compact-history .history-kda { font-weight: 700; line-height: 1.2; }
       .compact-history .history-loadout { display: flex; align-items: center; justify-content: flex-end; gap: 4px; }
@@ -292,7 +291,7 @@
     </footer>
 
     <script src="js/config.example.js?v=20261009-6"></script>
-    <script src="js/app.js?v=20261223-3"></script>
+    <script src="js/app.js?v=20261223-4"></script>
     <script>
       (() => {
         const RECENT_LIMIT = 20;
