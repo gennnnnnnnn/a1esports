@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:46:12.517Z",
+  "updatedAt": "2026-12-23T07:51:27.832Z",
   "source": {
     "provider": "GitHub Actions",
     "accountRegion": "asia",
@@ -342,7 +342,7 @@
   ],
   "latestNotes": [
     {
-      "date": "2026-12-23T07:46:12.515Z",
+      "date": "2026-12-23T07:51:27.831Z",
       "player": "Road to the Top#A1E",
       "scope": "Last 20 ranked games",
       "summary": "Road to the Top#A1E: last 20 games, 11W-9L, avg KDA 3.20, CS/min 5.31, vision/min 1.07.",
@@ -351,7 +351,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-23T07:46:12.516Z",
+      "date": "2026-12-23T07:51:27.831Z",
       "player": "Vua Bịp Gia Lai#7777",
       "scope": "Last 20 ranked games",
       "summary": "Vua Bịp Gia Lai#7777: last 20 games, 9W-11L, avg KDA 2.27, CS/min 7.37, vision/min 0.83.",
@@ -360,7 +360,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-23T07:46:12.516Z",
+      "date": "2026-12-23T07:51:27.831Z",
       "player": "Tian laoshi#2252",
       "scope": "Last 20 ranked games",
       "summary": "Tian laoshi#2252: last 20 games, 7W-13L, avg KDA 2.58, CS/min 6.74, vision/min 0.87.",
@@ -369,7 +369,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-23T07:46:12.516Z",
+      "date": "2026-12-23T07:51:27.832Z",
       "player": "Hốc Văn Trưởng#1207",
       "scope": "Last 20 ranked games",
       "summary": "Hốc Văn Trưởng#1207: last 20 games, 8W-12L, avg KDA 2.93, CS/min 7.66, vision/min 1.40.",
@@ -378,7 +378,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-23T07:46:12.516Z",
+      "date": "2026-12-23T07:51:27.832Z",
       "player": "HoangLiuMu#2252",
       "scope": "Last 20 ranked games",
       "summary": "HoangLiuMu#2252: last 20 games, 8W-12L, avg KDA 4.46, CS/min 6.40, vision/min 1.17.",
@@ -387,7 +387,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-23T07:46:12.516Z",
+      "date": "2026-12-23T07:51:27.832Z",
       "player": "25 Tuổi Lấy Vợ#1207",
       "scope": "Last 20 ranked games",
       "summary": "25 Tuổi Lấy Vợ#1207: last 20 games, 8W-12L, avg KDA 3.27, CS/min 7.28, vision/min 1.15.",
@@ -396,7 +396,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-23T07:46:12.516Z",
+      "date": "2026-12-23T07:51:27.832Z",
       "player": "ĐấuTônCườngGiả#skepy",
       "scope": "Last 20 ranked games",
       "summary": "ĐấuTônCườngGiả#skepy: last 20 games, 10W-10L, avg KDA 3.34, CS/min 7.34, vision/min 0.90.",
@@ -405,7 +405,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-23T07:46:12.516Z",
+      "date": "2026-12-23T07:51:27.832Z",
       "player": "Đéo chơi Aram#6887",
       "scope": "Last 20 ranked games",
       "summary": "Đéo chơi Aram#6887: last 20 games, 11W-9L, avg KDA 3.53, CS/min 6.93, vision/min 1.20.",
@@ -414,7 +414,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-23T07:46:12.517Z",
+      "date": "2026-12-23T07:51:27.832Z",
       "player": "ANTI BORNG#1152",
       "scope": "Last 20 ranked games",
       "summary": "ANTI BORNG#1152: last 20 games, 16W-4L, avg KDA 4.25, CS/min 7.55, vision/min 0.93.",
@@ -423,7 +423,7 @@
       "actions": "Review deaths before objectives, recall earlier, and track whether CS/min drops after 14 minutes."
     },
     {
-      "date": "2026-12-23T07:46:12.517Z",
+      "date": "2026-12-23T07:51:27.832Z",
       "player": "Jinbe#2303",
       "scope": "Last 20 ranked games",
       "summary": "Jinbe#2303: last 20 games, 10W-10L, avg KDA 4.75, CS/min 6.59, vision/min 1.13.",
@@ -12240,6 +12240,7 @@
         1028,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -12295,6 +12296,7 @@
         0,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -12350,6 +12352,7 @@
         2503,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -12907,6 +12910,7 @@
         6697,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -13017,6 +13021,7 @@
         6697,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         14,
         11
@@ -14472,6 +14477,7 @@
         6333,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -15134,6 +15140,7 @@
         3067,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         11,
         4
@@ -15299,6 +15306,7 @@
         3047,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         11,
         4
@@ -15464,6 +15472,7 @@
         6699,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         11,
         4
@@ -16740,6 +16749,7 @@
         3171,
         3363
       ],
+      "roleBoundItem": 1206,
       "summonerSpells": [
         12,
         4
@@ -17622,6 +17632,7 @@
         3158,
         3364
       ],
+      "roleBoundItem": 2055,
       "summonerSpells": [
         7,
         4
@@ -17677,6 +17688,7 @@
         3175,
         3340
       ],
+      "roleBoundItem": 1206,
       "summonerSpells": [
         14,
         4
@@ -23236,6 +23248,7 @@
         3175,
         3340
       ],
+      "roleBoundItem": 1206,
       "summonerSpells": [
         14,
         4
@@ -24298,6 +24311,7 @@
         3175,
         3340
       ],
+      "roleBoundItem": 1206,
       "summonerSpells": [
         14,
         4
@@ -24521,6 +24535,7 @@
         3171,
         3340
       ],
+      "roleBoundItem": 1206,
       "summonerSpells": [
         14,
         4
@@ -29466,6 +29481,7 @@
         3175,
         3363
       ],
+      "roleBoundItem": 1206,
       "summonerSpells": [
         12,
         4
@@ -29855,6 +29871,7 @@
         1001,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         11,
         4
@@ -29910,6 +29927,7 @@
         3087,
         3363
       ],
+      "roleBoundItem": 3008,
       "summonerSpells": [
         4,
         21
@@ -30020,6 +30038,7 @@
         3111,
         3340
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         11,
         4
@@ -30075,6 +30094,7 @@
         3124,
         3340
       ],
+      "roleBoundItem": 3006,
       "summonerSpells": [
         4,
         21
@@ -30350,6 +30370,7 @@
         3087,
         3363
       ],
+      "roleBoundItem": 3006,
       "summonerSpells": [
         4,
         21
@@ -33438,6 +33459,7 @@
         6696,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -33493,6 +33515,7 @@
         3041,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -36317,6 +36340,7 @@
         3814,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -45081,6 +45105,7 @@
         4630,
         3363
       ],
+      "roleBoundItem": 3020,
       "summonerSpells": [
         4,
         14
@@ -45136,6 +45161,7 @@
         6657,
         3363
       ],
+      "roleBoundItem": 3009,
       "summonerSpells": [
         4,
         6
@@ -47446,6 +47472,7 @@
         3070,
         3340
       ],
+      "roleBoundItem": 1001,
       "summonerSpells": [
         4,
         12
@@ -58027,6 +58054,7 @@
         0,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         11,
         4
@@ -58137,6 +58165,7 @@
         3071,
         3340
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         11,
         4
@@ -58907,6 +58936,7 @@
         1033,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         11,
         4
@@ -59348,6 +59378,7 @@
         3026,
         3363
       ],
+      "roleBoundItem": 3006,
       "summonerSpells": [
         4,
         21
@@ -59513,6 +59544,7 @@
         1038,
         3363
       ],
+      "roleBoundItem": 3006,
       "summonerSpells": [
         4,
         21
@@ -59568,6 +59600,7 @@
         1037,
         3363
       ],
+      "roleBoundItem": 3158,
       "summonerSpells": [
         4,
         21
@@ -67771,6 +67804,7 @@
         1037,
         3363
       ],
+      "roleBoundItem": 3006,
       "summonerSpells": [
         21,
         4
@@ -67881,6 +67915,7 @@
         3111,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         11,
         4
@@ -68871,6 +68906,7 @@
         0,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         11,
         4
@@ -89355,6 +89391,7 @@
         0,
         3340
       ],
+      "roleBoundItem": 1206,
       "summonerSpells": [
         4,
         12
@@ -89410,6 +89447,7 @@
         0,
         3340
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -89465,6 +89503,7 @@
         4633,
         3340
       ],
+      "roleBoundItem": 1220,
       "summonerSpells": [
         4,
         14
@@ -94330,6 +94369,7 @@
         0,
         3363
       ],
+      "roleBoundItem": 2422,
       "summonerSpells": [
         4,
         21
@@ -94440,6 +94480,7 @@
         0,
         3363
       ],
+      "roleBoundItem": 2422,
       "summonerSpells": [
         4,
         21
@@ -94772,6 +94813,7 @@
         3173,
         3363
       ],
+      "roleBoundItem": 1206,
       "summonerSpells": [
         4,
         12
@@ -95323,6 +95365,7 @@
         3144,
         3363
       ],
+      "roleBoundItem": 3009,
       "summonerSpells": [
         4,
         21
@@ -98798,6 +98841,7 @@
         3051,
         3363
       ],
+      "roleBoundItem": 3111,
       "summonerSpells": [
         4,
         21
@@ -98908,6 +98952,7 @@
         1057,
         3364
       ],
+      "roleBoundItem": 1208,
       "summonerSpells": [
         4,
         7
@@ -99238,6 +99283,7 @@
         0,
         3363
       ],
+      "roleBoundItem": 1206,
       "summonerSpells": [
         4,
         12
@@ -102823,6 +102869,7 @@
         3097,
         3363
       ],
+      "roleBoundItem": 3009,
       "summonerSpells": [
         4,
         6
@@ -103043,6 +103090,7 @@
         0,
         3363
       ],
+      "roleBoundItem": 3006,
       "summonerSpells": [
         4,
         21
@@ -113887,6 +113935,7 @@
         3165,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -113997,6 +114046,7 @@
         0,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -115537,6 +115587,7 @@
         1058,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -149446,6 +149497,7 @@
         3116,
         3340
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -149501,6 +149553,7 @@
         1011,
         3340
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -149556,6 +149609,7 @@
         1058,
         3364
       ],
+      "roleBoundItem": 1209,
       "summonerSpells": [
         4,
         11
@@ -240332,7 +240386,7 @@
       "queue": "Solo/Duo",
       "matchId": "VN2_1515525419",
       "gameStart": "2026-07-25T16:42:10.988Z",
-      "capturedAt": "2026-12-23T07:46:12.908Z",
+      "capturedAt": "2026-12-23T07:51:28.132Z",
       "tier": "DIAMOND",
       "rank": "II",
       "lp": 75,
@@ -240364,7 +240418,7 @@
       "queue": "Solo/Duo",
       "matchId": "VN2_1521059461",
       "gameStart": "2026-07-29T16:12:58.775Z",
-      "capturedAt": "2026-12-23T07:46:12.776Z",
+      "capturedAt": "2026-12-23T07:51:28.039Z",
       "tier": "DIAMOND",
       "rank": "II",
       "lp": 75,
