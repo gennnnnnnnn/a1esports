@@ -125,6 +125,7 @@ function toMatchRow(player, match, part) {
     objectiveDamage,
     objectiveDamageMin: round(durationMin ? objectiveDamage / durationMin : 0),
     items: [part.item0, part.item1, part.item2, part.item3, part.item4, part.item5, part.item6].map((item) => Number(item) || 0),
+    roleBoundItem: Number.isInteger(part.roleBoundItem) ? part.roleBoundItem : null,
     summonerSpells: [part.summoner1Id, part.summoner2Id].map((spell) => Number(spell) || 0),
     skinId: part.skinId ?? part.skinID ?? null,
     skinName: part.skinName || "",

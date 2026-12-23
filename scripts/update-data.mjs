@@ -12,6 +12,8 @@ const ENRICH_MISSING_MATCH_LIMIT = Number(process.env.ENRICH_MISSING_MATCH_LIMIT
 const HISTORICAL_BACKFILL = process.env.HISTORICAL_BACKFILL !== "false";
 const RECENT_MATCH_LIMIT = Number(process.env.RECENT_MATCH_LIMIT || 20);
 const RIOT_REQUEST_DELAY_MS = Number(process.env.RIOT_REQUEST_DELAY_MS || 1250);
+const ROLE_QUEST_REFRESH_PER_QUEUE = 3;
+const ROLE_QUEST_START = Date.UTC(2026, 0, 7);
 const RANKED_QUEUES = [420, 440];
 const MATCH_STAT_VERSION = 2;
 const OUTPUT_PATH = path.resolve("data/rift-lab.json");
@@ -306,12 +308,19 @@ async function fetchPlayerMatches(player, matchDetailCache, existingMatches) {
   }
 
   const uniqueIds = [...new Map(ids.map((item) => [item.matchId, item])).values()];
+  const questRefreshes = new Map();
 
-  for (const { matchId } of uniqueIds) {
+  for (const { matchId, queueId } of uniqueIds) {
     const existing = existingMatches.get(matchRowKey({ matchId, player: player.name }));
     if (existing && !needsStatRefresh(existing)) {
-      rows.push(existing);
-      continue;
+      const refreshed = questRefreshes.get(queueId) || 0;
+      const needsQuestItem = existing.roleBoundItem === undefined &&
+        Date.parse(existing.gameStart) >= ROLE_QUEST_START;
+      if (!needsQuestItem || refreshed >= ROLE_QUEST_REFRESH_PER_QUEUE) {
+        rows.push(existing);
+        continue;
+      }
+      questRefreshes.set(queueId, refreshed + 1);
     }
 
     const match = await getMatchDetail(matchId, matchDetailCache);
@@ -465,6 +474,7 @@ function toMatchRow(player, match, part) {
     objectiveDamageMin: round(durationMin ? objectiveDamage / durationMin : 0),
     items: [part.item0, part.item1, part.item2, part.item3, part.item4, part.item5, part.item6]
       .map((item) => Number(item) || 0),
+    roleBoundItem: Number.isInteger(part.roleBoundItem) ? part.roleBoundItem : null,
     summonerSpells: [part.summoner1Id, part.summoner2Id].map((spell) => Number(spell) || 0),
     skinId: part.skinId ?? part.skinID ?? null,
     skinName: part.skinName || "",
