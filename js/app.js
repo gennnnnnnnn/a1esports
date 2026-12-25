@@ -584,8 +584,8 @@
     const controls = document.querySelectorAll("[data-global-season-select]");
     if (!controls.length) return;
 
-    const seasons = seasonsFromMatches(data.matches, data.source);
-    const currentSeasonKey = seasonOf(new Date()).key;
+    const seasons = yearsFromMatches(data.matches, data.source);
+    const currentSeasonKey = String(new Date(Date.now() + 7 * 3600000).getUTCFullYear());
     const stored = storedSeasonSelection(currentSeasonKey);
     const selected = seasons.some((season) => season.key === stored)
       ? stored
@@ -594,7 +594,7 @@
 
     controls.forEach((select) => {
       select.innerHTML = seasons.map((season) => {
-        return `<option value="${escapeHtml(season.key)}">${escapeHtml(`${season.label} (${season.range})`)}</option>`;
+        return `<option value="${escapeHtml(season.key)}">${escapeHtml(season.label)}</option>`;
       }).join("");
       select.value = selected;
       select.addEventListener("change", () => {
@@ -630,7 +630,7 @@
   }
 
   function activeSeason(data) {
-    const seasons = seasonsFromMatches(data.matches || [], data.source);
+    const seasons = yearsFromMatches(data.matches || [], data.source);
     return seasons.find((season) => season.key === window.RIFT_LAB_SELECTED_SEASON) || seasons[0] || null;
   }
 
@@ -649,7 +649,7 @@
     const nodes = document.querySelectorAll("[data-season-countdown]");
     if (!nodes.length) return;
 
-    const season = activeSeason(data || {});
+    const season = seasonOf(new Date());
     const end = seasonEndGmt7(season);
     const remaining = end ? end.getTime() - Date.now() : 0;
     const text = end ? (remaining > 0 ? countdownText(remaining) : "Season ended") : "End date TBA";
@@ -728,6 +728,22 @@
       byKey.set(fallback.key, fallback);
     }
     return [...byKey.values()].sort((a, b) => b.start - a.start);
+  }
+
+  function yearsFromMatches(matches, source = {}) {
+    const currentYear = new Date(Date.now() + 7 * 3600000).getUTCFullYear();
+    const years = new Set(seasonsFromMatches(matches, source).map((season) => season.start.getUTCFullYear()));
+    years.add(currentYear);
+    (matches || []).forEach((match) => {
+      const date = new Date(match?.gameStart);
+      if (!Number.isNaN(date.getTime())) years.add(new Date(date.getTime() + 7 * 3600000).getUTCFullYear());
+    });
+    return [...years].sort((a, b) => b - a).map((year) => ({
+      key: String(year), label: String(year), year,
+      range: "Jan-Dec",
+      start: new Date(Date.UTC(year, 0, 1) - 7 * 3600000),
+      end: new Date(Date.UTC(year + 1, 0, 1) - 7 * 3600000)
+    }));
   }
 
   function seasonOf(dateLike) {
@@ -1155,11 +1171,11 @@
   }
 
   function scheduleYearRange(season) {
-    const year = season.start.getUTCFullYear();
+    const year = season.year || season.start.getUTCFullYear();
     return {
       year,
-      start: new Date(Date.UTC(year, 0, 1)),
-      end: new Date(Date.UTC(year + 1, 0, 1))
+      start: new Date(Date.UTC(year, 0, 1) - 7 * 3600000),
+      end: new Date(Date.UTC(year + 1, 0, 1) - 7 * 3600000)
     };
   }
 
