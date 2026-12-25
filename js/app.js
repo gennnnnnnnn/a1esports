@@ -418,6 +418,7 @@
       summaryRows,
       latestNotes,
       matches,
+      lpHistory: asArray(data.lpHistory),
       metrics
     };
   }
@@ -1272,13 +1273,42 @@
     };
   }
 
+  function annualQueueRank(player, mode) {
+    const data = window.RIFT_LAB_DATA || {};
+    const year = activeSeason(data);
+    const queueId = mode === "flex" ? 440 : 420;
+    const samePlayer = (entry) => player.puuid && entry.playerPuuid
+      ? player.puuid === entry.playerPuuid
+      : normalizeKey(entry.player) === normalizeKey(player.name);
+    const inYear = (value) => {
+      const date = new Date(value);
+      return year && !Number.isNaN(date.getTime()) && date >= year.start && date < year.end;
+    };
+    const records = (data.lpHistory || []).filter((point) => samePlayer(point)
+      && Number(point.queueId) === queueId && point.tier
+      && Number.isFinite(Number(point.lp))
+      // A recovered baseline belongs to its observation date, not an older match date.
+      && inYear(point.capturedAt || point.gameStart));
+    if (inYear(data.updatedAt) && player[`${mode}Tier`]) {
+      records.push({ tier: player[`${mode}Tier`], rank: player[`${mode}Rank`],
+        lp: player[`${mode}Lp`], capturedAt: data.updatedAt });
+    }
+    records.sort((a, b) => new Date(a.capturedAt || a.gameStart) - new Date(b.capturedAt || b.gameStart));
+    const latest = records[records.length - 1] || null;
+    const peak = records.reduce((best, point) => !best
+      || rankScore(point.tier, point.rank, point.lp) > rankScore(best.tier, best.rank, best.lp) ? point : best, null);
+    const matches = new Map(activeSeasonMatches(data).filter((match) => samePlayer(match)
+      && Number(match.queueId) === queueId).map((match, index) => [match.matchId || index, match]));
+    const wins = [...matches.values()].filter((match) => match.result === "Win").length;
+    const losses = [...matches.values()].filter((match) => match.result === "Loss").length;
+    return { latest, peak, wins, losses, winRate: wins + losses ? wins / (wins + losses) * 100 : null, year: year?.label || "" };
+  }
+
   function leagueRankPanel(label, player, mode) {
-    const tier = player[`${mode}Tier`];
-    const rank = player[`${mode}Rank`];
-    const lp = player[`${mode}Lp`];
-    const wins = player[`${mode}Wins`];
-    const losses = player[`${mode}Losses`];
-    const winRate = player[`${mode}Wr`];
+    const { latest, peak, wins, losses, winRate, year } = annualQueueRank(player, mode);
+    const tier = latest?.tier;
+    const record = wins + losses ? `${percentText(winRate)} | ${wins}/${losses}` : "No matches recorded";
+    const peakText = peak ? rankText(peak.tier, peak.rank, Number(peak.lp)) : "Unavailable";
 
     return `
       <section class="league-rank-panel ${mode === "flex" ? "flex" : ""}">
@@ -1286,8 +1316,9 @@
           <div class="queue-title">${escapeHtml(label)}</div>
           <div class="rank-emblem ${escapeHtml(rankClass(tier))}"></div>
           <div>
-            <strong>${escapeHtml(rankText(tier, rank, lp))}</strong>
-            <small>${escapeHtml(`${percentText(winRate)} | ${formatNumber(wins)}/${formatNumber(losses)}`)}</small>
+            <strong title="${escapeAttr(`Latest recorded rank in ${year}`)}">${escapeHtml(latest ? rankText(tier, latest.rank, Number(latest.lp)) : "Rank unavailable")}</strong>
+            <small title="Recorded matches in the selected year">${escapeHtml(record)}</small>
+            <small class="rank-peak" title="${escapeAttr(`Highest recorded rank in ${year}; limited to saved rank snapshots`)}"><span>Peak rank</span>${escapeHtml(peakText)}</small>
           </div>
         </div>
         <div class="peak-badge">Current</div>

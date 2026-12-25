@@ -183,7 +183,8 @@ button {
 }
 
 .header-season-control select {
-  width: min(250px, 28vw);
+  width: 88px;
+  flex: 0 0 88px;
   min-height: 34px;
   border: 0;
   border-radius: 6px;
@@ -590,7 +591,23 @@ h3 {
 
 .rank-main strong,
 .rank-main small {
+  line-height: 1.4;
   display: block;
+}
+
+.rank-main .rank-peak {
+  margin-top: 6px;
+  padding-top: 5px;
+  border-top: 1px solid #454a52;
+  font-size: .65rem;
+  white-space: nowrap;
+  color: #f2c15b;
+}
+
+.rank-peak span {
+  display: block;
+  font-size: .6rem;
+  color: #aeb5bf;
 }
 
 .rank-main strong {
@@ -1398,7 +1415,8 @@ h3 {
   }
 
   .header-season-control {
-    width: 100%;
+    width: fit-content;
+    align-self: flex-start;
   }
 
   .season-countdown {
@@ -1406,7 +1424,7 @@ h3 {
   }
 
   .header-season-control select {
-    width: 100%;
+    width: 88px;
   }
 
   .hero,
