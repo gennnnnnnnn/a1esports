@@ -1,4 +1,5 @@
 import { readFile, writeFile } from "node:fs/promises";
+import { opponentChampion } from "./matchup.mjs";
 import { riotRouting, matchRegionForId } from "./riot-routing.mjs";
 
 const OUTPUT_PATH = new URL("../data/rift-lab.json", import.meta.url);
@@ -98,6 +99,7 @@ function toMatchRow(player, match, part) {
     playerPuuid: player.puuid,
     riotId: player.riotName && player.tag ? `${player.riotName}#${player.tag}` : player.name,
     champion: part.championName || "Unknown",
+    opponentChampion: opponentChampion(match, part),
     role: part.teamPosition || part.lane || "",
     result: part.win ? "Win" : "Loss",
     kills,

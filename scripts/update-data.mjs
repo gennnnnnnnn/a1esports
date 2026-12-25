@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { opponentChampion } from "./matchup.mjs";
 import { riotRouting, matchRegionForId } from "./riot-routing.mjs";
 
 const ACCOUNT_REGION = "asia";
@@ -308,11 +309,15 @@ async function fetchPlayerMatches(player, matchDetailCache, existingMatches) {
   }
 
   const uniqueIds = [...new Map(ids.map((item) => [item.matchId, item])).values()];
+  const recentIds = new Set([...existingMatches.values()]
+    .filter((match) => match.player === player.name)
+    .sort((a, b) => new Date(b.gameStart) - new Date(a.gameStart))
+    .slice(0, RECENT_MATCH_LIMIT).map((match) => match.matchId));
   const questRefreshes = new Map();
 
   for (const { matchId, queueId } of uniqueIds) {
     const existing = existingMatches.get(matchRowKey({ matchId, player: player.name }));
-    if (existing && !needsStatRefresh(existing)) {
+    if (existing && !needsStatRefresh(existing) && !(recentIds.has(matchId) && existing.opponentChampion === undefined)) {
       const refreshed = questRefreshes.get(queueId) || 0;
       const needsQuestItem = existing.roleBoundItem === undefined &&
         Date.parse(existing.gameStart) >= ROLE_QUEST_START;
@@ -446,6 +451,7 @@ function toMatchRow(player, match, part) {
     playerPuuid: player.puuid,
     riotId: `${player.riotName}#${player.tag}`,
     champion: part.championName || "Unknown",
+    opponentChampion: opponentChampion(match, part),
     role: part.teamPosition || part.lane || "",
     result: part.win ? "Win" : "Loss",
     kills,

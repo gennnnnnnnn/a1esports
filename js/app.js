@@ -498,6 +498,7 @@
       playerPuuid: text(read(match, ["playerPuuid", "Player PUUID"])),
       riotId: text(read(match, ["riotId", "Riot ID"])),
       champion: text(read(match, ["champion", "Champion"])) || "Unknown",
+      opponentChampion: text(read(match, ["opponentChampion"])),
       role: text(read(match, ["role", "Role", "teamPosition", "Team Position"])),
       result: normalizeResult(read(match, ["result", "Result"])),
       kills,
@@ -1351,7 +1352,10 @@
       const duration = formatDuration(match.durationMin);
       const build = matchBuild(match);
       return `<li data-result="${escapeAttr(match.result)}" aria-label="${escapeAttr(match.result)}">
-        <img class="history-pick" loading="lazy" src="${escapeAttr(championIcon(match.champion, match.gameVersion))}" alt="${escapeAttr(match.champion)}">
+        <span class="history-matchup">
+          <img class="history-pick" loading="lazy" src="${escapeAttr(championIcon(match.champion, match.gameVersion))}" alt="${escapeAttr(match.champion)}">
+          ${match.opponentChampion ? `<img class="history-opponent" loading="lazy" src="${escapeAttr(championIcon(match.opponentChampion, match.gameVersion))}" alt="Opponent ${escapeAttr(match.opponentChampion)}" title="${escapeAttr(match.champion)} vs ${escapeAttr(match.opponentChampion)}">` : ""}
+        </span>
         <div class="history-meta">
           <small title="${queue}${duration ? ` · ${duration}` : ""}">${queue}${duration ? ` · ${duration}` : ""}</small>
           <span class="history-kda" title="Kills / deaths / assists">${match.kills}/${match.deaths}/${match.assists}</span>
